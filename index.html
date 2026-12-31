@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shubh Ads — Performance Creative Strategist</title>
+<meta name="description" content="Shubham Gumasta, Performance Creative Strategist. UGC ads, AI ads and VSLs for D2C brands. 13M+ views, 20 angles per brand, winning hook in 7 days.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#141114;--bg2:#1c171c;--card:#211a21;--line:#372b37;--ink:#fff7f2;--mut:#c9b8c4;--red:#e63946;--maroon:#8e2233;--gold:#ffb35c}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;background:radial-gradient(900px 500px at 85% -5%,rgba(230,57,70,.28),transparent 60%),radial-gradient(700px 500px at -10% 30%,rgba(142,34,51,.35),transparent 60%);pointer-events:none;z-index:0}
+main,header,footer{position:relative;z-index:1}
+h1,h2,h3,.big{font-family:"Bricolage Grotesque",Inter,sans-serif;line-height:.98}
+a{color:inherit}
+.wrap{max-width:1180px;margin:auto;padding:0 20px}
+header{position:sticky;top:0;backdrop-filter:blur(14px);background:rgba(20,17,20,.78);border-bottom:1px solid var(--line);z-index:50}
+.nav{display:flex;justify-content:space-between;align-items:center;padding-top:14px;padding-bottom:14px}
+.logo{font-family:"Bricolage Grotesque";font-weight:800;font-size:24px;letter-spacing:-.02em}
+.logo span{color:var(--red)}
+.nav a.btn,.btn{display:inline-block;background:var(--red);color:#fff;text-decoration:none;font-weight:700;padding:11px 18px;border-radius:999px;border:0;cursor:pointer}
+.btn.ghost{background:transparent;border:1px solid var(--line);color:var(--ink)}
+.hero{padding:64px 0 34px;display:grid;grid-template-columns:1.25fr .75fr;gap:36px;align-items:center}
+.kicker{color:var(--gold);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:12px;margin-bottom:16px}
+h1{font-size:clamp(44px,8vw,92px);letter-spacing:-.03em}
+h1 em{color:var(--red);font-style:normal}
+.sub{color:var(--mut);font-size:clamp(16px,2.4vw,20px);line-height:1.55;margin:20px 0 26px;max-width:640px}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap}
+.photo{justify-self:center;text-align:center}
+.photo img{width:min(320px,72vw);aspect-ratio:1;object-fit:cover;border-radius:50%;border:6px solid var(--maroon);box-shadow:0 30px 80px rgba(230,57,70,.35)}
+.photo p{color:var(--mut);margin-top:14px;font-weight:600}
+.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:26px 0 10px}
+.metric{background:linear-gradient(160deg,var(--card),var(--bg2));border:1px solid var(--line);border-radius:20px;padding:22px}
+.metric b{font-family:"Bricolage Grotesque";font-size:clamp(34px,6vw,58px);display:block}
+.metric b i{color:var(--red);font-style:normal}
+.metric span{color:var(--mut);font-weight:600}
+.marquee{border-block:1px solid var(--line);padding:13px 0;overflow:hidden;white-space:nowrap;color:var(--mut);font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:13px}
+.marquee div{display:inline-block;animation:scroll 26s linear infinite}
+@keyframes scroll{to{transform:translateX(-50%)}}
+section{padding:64px 0 8px}
+.sec-k{color:var(--gold);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:12px}
+h2{font-size:clamp(32px,5.5vw,56px);letter-spacing:-.02em;margin:10px 0 12px}
+.lead{color:var(--mut);line-height:1.6;max-width:720px;margin-bottom:26px}
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:22px}
+.filters button{background:var(--card);color:var(--ink);border:1px solid var(--line);padding:10px 16px;border-radius:999px;font-weight:700;cursor:pointer;font-family:inherit}
+.filters button.on{background:var(--red);border-color:var(--red);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:24px;overflow:hidden;transition:transform .25s,border-color .25s}
+.card:hover{transform:translateY(-4px);border-color:var(--red)}
+.phone{position:relative;aspect-ratio:9/14;background:#000}
+.phone video{width:100%;height:100%;object-fit:cover;display:block}
+.play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:linear-gradient(180deg,transparent 45%,rgba(0,0,0,.55));border:0;cursor:pointer;width:100%}
+.play span{width:64px;height:64px;border-radius:50%;background:var(--red);color:#fff;display:flex;align-items:center;justify-content:center;font-size:24px;box-shadow:0 12px 34px rgba(230,57,70,.55);padding-left:4px}
+.card.playing .play{display:none}
+.meta{padding:15px 16px 17px}
+.tag{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.1em;padding:5px 9px;border-radius:999px;background:rgba(230,57,70,.16);color:#ff8b96;margin-bottom:9px}
+.tag.sample{background:rgba(255,179,92,.15);color:var(--gold)}
+.meta h3{font-size:19px;margin-bottom:6px}
+.meta p{color:var(--mut);font-size:14px;line-height:1.5}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px}
+.step b.num{color:var(--red);font-family:"Bricolage Grotesque";font-size:30px;display:block;margin-bottom:8px}
+.step h3{margin-bottom:7px}
+.step p{color:var(--mut);font-size:14px;line-height:1.55}
+.cases{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+.case{background:linear-gradient(165deg,var(--card),var(--bg2));border:1px solid var(--line);border-radius:24px;padding:24px}
+.case h3{font-size:24px;margin:8px 0 14px}
+.case dl{display:grid;gap:11px}
+.case dt{color:var(--gold);font-weight:800;font-size:12px;letter-spacing:.1em;text-transform:uppercase}
+.case dd{color:var(--mut);line-height:1.55;font-size:15px;margin-top:-6px}
+.case dd b{color:var(--ink)}
+.hooklab{background:linear-gradient(150deg,#2a141c,var(--bg2));border:1px solid var(--maroon);border-radius:28px;padding:28px}
+.hooks{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:18px}
+.hook{background:rgba(0,0,0,.28);border:1px solid var(--line);border-radius:18px;padding:18px}
+.hook b{color:var(--gold);display:block;margin-bottom:7px}
+.hook p{color:var(--mut);line-height:1.55;font-size:14px}
+.tools{display:flex;gap:10px;flex-wrap:wrap}
+.tools span{border:1px solid var(--line);background:var(--card);padding:10px 15px;border-radius:999px;font-weight:700}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:24px}
+.panel h3{font-size:23px;margin-bottom:12px}
+.panel li{color:var(--mut);line-height:1.7;margin-left:18px}
+.cta{text-align:center;padding:70px 20px;background:linear-gradient(160deg,rgba(230,57,70,.2),transparent);border:1px solid var(--maroon);border-radius:30px;margin:64px 0}
+.cta h2{margin-bottom:14px}
+.cta p{color:var(--mut);margin-bottom:24px;line-height:1.6}
+footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--mut);font-size:14px}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .6s,transform .6s}
+.reveal.in{opacity:1;transform:none}
+@media(max-width:820px){.hero{grid-template-columns:1fr;padding-top:40px}.photo{order:-1}.photo img{width:190px}.metrics{grid-template-columns:1fr 1fr 1fr;gap:9px}.metric{padding:14px}.metric span{font-size:12px}.split{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr;gap:12px}.meta{padding:12px}.meta h3{font-size:16px}}
+@media(max-width:430px){.grid{grid-template-columns:1fr 1fr}.metrics{grid-template-columns:1fr}.metric{display:flex;justify-content:space-between;align-items:center}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><div class="logo">shubh<span>ads</span></div><a class="btn" href="#contact">Hire me</a></div></header>
+<main class="wrap">
+  <div class="hero">
+    <div>
+      <p class="kicker">Performance Creative Strategist · D2C · Meta Ads</p>
+      <h1>Give me a product.<br>I will find <em>its angle.</em></h1>
+      <p class="sub">I am Shubham Gumasta. I research the customer, write the hooks, make the UGC and AI ads, and test 20 angles per brand to find the winner in 7 days. Two years inside a performance marketing agency, making creatives judged by views, leads and sales.</p>
+      <div class="hero-cta"><a class="btn" href="#work">Watch the work</a><a class="btn ghost" href="#cases">Case studies</a></div>
+    </div>
+    <div class="photo"><img src="photo.jpg" alt="Shubham Gumasta"><p>Shubham Gumasta · Bhopal, India</p></div>
+  </div>
+
+  <div class="metrics reveal">
+    <div class="metric"><b>13M<i>+</i></b><span>views generated for clients</span></div>
+    <div class="metric"><b>30K</b><span>followers grown on a city page</span></div>
+    <div class="metric"><b>20</b><span>angles tested per brand, winner in 7 days</span></div>
+  </div>
+
+  <div class="marquee"><div>UGC Ads · AI Ads · VSLs · Hook Testing · Meta Ads · D2C · Short-Form · AI Avatars · UGC Ads · AI Ads · VSLs · Hook Testing · Meta Ads · D2C · Short-Form · AI Avatars ·&nbsp;</div></div>
+
+  <section id="work">
+    <p class="sec-k">Selected work</p>
+    <h2>Ads you can watch, not just read about</h2>
+    <p class="lead">Tap any video to play it here. Real client work is labelled real. Self-initiated angle tests are labelled sample, so you always know what you are looking at.</p>
+    <div class="filters" id="filters">
+      <button class="on" data-f="all">All</button><button data-f="ugc">UGC Ads</button><button data-f="ai">AI Ads</button><button data-f="sample">Angle Tests</button>
+    </div>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <section id="system" class="reveal">
+    <p class="sec-k">My system</p>
+    <h2>Research. Test. Kill. Iterate.</h2>
+    <p class="lead">One variable per test, so every result teaches something. The hook is the first variable I test, because the first 3 seconds decide whether the ad lives.</p>
+    <div class="steps">
+      <div class="step"><b class="num">01</b><h3>Research</h3><p>Customer reviews, competitor ads in the Meta Ad Library, comments and objections. Insight before script.</p></div>
+      <div class="step"><b class="num">02</b><h3>20 Angles</h3><p>Problem, proof, comparison, founder, reaction, myth-bust. Twenty ways into the same product.</p></div>
+      <div class="step"><b class="num">03</b><h3>Hook Test</h3><p>Same body, different first 3 seconds. UGC, AI avatar or founder format, whichever fits the angle.</p></div>
+      <div class="step"><b class="num">04</b><h3>Winner in 7 Days</h3><p>Read the numbers, kill the weak angles fast, keep the one the audience already voted for.</p></div>
+      <div class="step"><b class="num">05</b><h3>Iterate</h3><p>New hooks and formats on the winning angle, so the winner keeps scaling instead of fatiguing.</p></div>
+    </div>
+  </section>
+
+  <section class="reveal">
+    <div class="hooklab">
+      <p class="sec-k">Hook lab</p>
+      <h2 style="font-size:clamp(28px,4.5vw,42px)">One angle. Three hooks. Two formats.</h2>
+      <p class="lead" style="margin-bottom:0">How I open the same product three different ways before spending on production. Examples from my angle-test work above, labelled sample.</p>
+      <div class="hooks">
+        <div class="hook"><b>Hook 1 · Problem first</b><p>Open on the pain the customer already feels, product enters as the answer. Built for cold audiences who do not know the brand yet.</p></div>
+        <div class="hook"><b>Hook 2 · Proof first</b><p>Open on the result or demonstration, then explain. Built for viewers who skip anything that looks like an ad.</p></div>
+        <div class="hook"><b>Hook 3 · Curiosity first</b><p>Open on a question or myth the viewer wants answered. Built to hold watch time and comments.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="cases" class="reveal">
+    <p class="sec-k">Case studies</p>
+    <h2>Problem, insight, creative, proof</h2>
+    <p class="lead">Only true numbers here. Where a client result was not shared with me, I say what was delivered instead of inventing a metric.</p>
+    <div class="cases">
+      <article class="case"><span class="tag">REAL CLIENT</span><h3>Puja Aneja: a month of AI avatar content</h3>
+        <dl><dt>Problem</dt><dd>Daily content without daily shooting.</dd>
+        <dt>Insight</dt><dd>Consistency beats production value for a personal brand. The face and voice must stay the same every day.</dd>
+        <dt>Creative</dt><dd>AI avatar pipeline: scripts, avatar generation, edit, captions, ready-to-post reels.</dd>
+        <dt>Delivered</dt><dd><b>A full month of AI avatar content</b> for a real client, no real footage needed.</dd></dl></article>
+      <article class="case"><span class="tag">REAL CLIENTS · D2C</span><h3>D2C fashion: Sweana Creation &amp; Pacific Ocean</h3>
+        <dl><dt>Problem</dt><dd>Apparel and home products need ads that stop the scroll in a feed full of fashion.</dd>
+        <dt>Insight</dt><dd>Show the product in a real moment first, sell second. UGC feel for trust, AI visuals for scale.</dd>
+        <dt>Creative</dt><dd>Complete UGC and AI visual ads, end to end: angle, script, generation, edit.</dd>
+        <dt>Delivered</dt><dd><b>Multiple AI ads for Pacific Ocean</b> and complete UGC/AI ads for Sweana Creation. Watch two of them in the work grid above.</dd></dl></article>
+      <article class="case"><span class="tag">PROOF</span><h3>30K page, 13M+ client views</h3>
+        <dl><dt>Problem</dt><dd>Organic pages and client reels both die without a hook system.</dd>
+        <dt>Insight</dt><dd>Formats repeat, hooks rotate. Find the format the audience saves and shares, then feed it daily.</dd>
+        <dt>Creative</dt><dd>Short-form system across Reels, TikTok and Shorts, judged by views, leads and sales.</dd>
+        <dt>Proof</dt><dd><b>City-themed page grown to 30K followers. 13M+ views generated for clients</b> at THEADSLANCER.</dd></dl></article>
+      <article class="case"><span class="tag sample">SAMPLE ASSIGNMENT</span><h3>Miraggio: growth audit &amp; 30-day plan</h3>
+        <dl><dt>Problem</dt><dd>Early-stage D2C handbag brand, strong product, weak creative system.</dd>
+        <dt>Insight</dt><dd>Audit with real reported numbers first, then angles. The bag is selling, the system around it is the opportunity.</dd>
+        <dt>Creative</dt><dd>20 hook angles grouped by type, 30-day plan on a Rs 1 lakh budget, Monday founder report.</dd>
+        <dt>Delivered</dt><dd>6-slide strategy deck submitted as a Founder's Office assignment, labelled sample work.</dd></dl></article>
+    </div>
+  </section>
+
+  <section class="reveal">
+    <p class="sec-k">Capabilities</p>
+    <h2>Strategy and production, one person</h2>
+    <div class="split">
+      <div class="panel"><h3>Strategy</h3><ul><li>Customer and competitor research, Meta Ad Library</li><li>Angle and hook writing, script beats</li><li>Creative testing plans, one variable per test</li><li>UGC creator briefs and direction</li><li>Reading performance, killing weak angles</li></ul></div>
+      <div class="panel"><h3>Production</h3><ul><li>UGC ads, VSLs, Reels / TikTok / Shorts</li><li>AI avatar and fully-AI video ads</li><li>Shooting video when real footage wins</li><li>Premiere Pro and After Effects editing</li><li>Hinglish captions and fast variations</li></ul></div>
+    </div>
+    <p class="lead" style="margin-top:26px">AI workflow: script, storyboard, generate, edit, variations. Tools I use daily:</p>
+    <div class="tools"><span>Higgsfield</span><span>HeyGen</span><span>Flow</span><span>ChatGPT</span><span>Claude</span><span>Premiere Pro</span><span>After Effects</span></div>
+  </section>
+
+  <div class="cta" id="contact">
+    <h2>Your product. My angles.<br>Winner in 7 days.</h2>
+    <p>Performance Creative Strategist roles, D2C brands and agencies.<br>English and Hindi. Based in Bhopal, open to relocate for the right role.</p>
+    <div class="hero-cta" style="justify-content:center">
+      <a class="btn" href="mailto:Shubhgumasta.work@gmail.com">Shubhgumasta.work@gmail.com</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/shubham-gumasta/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn ghost" href="https://shubhvisuals.vercel.app" target="_blank" rel="noopener">Full video portfolio</a>
+    </div>
+  </div>
+</main>
+<footer><div class="wrap">Shubh Ads · Shubham Gumasta · Performance Creative Strategist · Real work and sample work are labelled on every video.</div></footer>
+<script>
+var VIDEOS=[
+ {f:"ugc-sewena",c:"ugc",tag:"REAL WORK",t:"Sweana Creation UGC Ad",d:"D2C fashion UGC ad, complete creative made end to end."},
+ {f:"ugc-sewena-clock",c:"ai",tag:"REAL WORK",t:"Sweana AI UGC Ad",d:"Fully-AI UGC ad for resin wall clocks, no real footage."},
+ {f:"ugc-diwali",c:"ugc",tag:"REAL WORK",t:"Diwali Sale UGC Ad",d:"Festive offer angle, built for the sale window."},
+ {f:"ugc-creator",c:"ugc",tag:"REAL WORK",t:"UGC Creator Ad",d:"Creator-led product ad in native UGC format."},
+ {f:"ai-avatar-reel",c:"ai",tag:"REAL WORK",t:"AI Avatar Reel",d:"Avatar content system, same face and voice daily."},
+ {f:"ai-avatar-ad",c:"ai",tag:"REAL WORK",t:"AI Avatar Ad",d:"AI avatar ad creative, script to final edit."},
+ {f:"vsl",c:"ugc",tag:"REAL WORK",t:"VSL Creative",d:"Video sales letter structure: hook, story, offer."},
+ {f:"angle-palmonas",c:"sample",tag:"ANGLE TEST · SAMPLE",t:"Palmonas Angle Test",d:"Self-initiated spec ad. Insight, hook, script, edit."},
+ {f:"angle-minimalist",c:"sample",tag:"ANGLE TEST · SAMPLE",t:"Minimalist Angle Test",d:"Self-initiated spec ad for a skincare angle."},
+ {f:"angle-boat",c:"sample",tag:"ANGLE TEST · SAMPLE",t:"boAt Angle Test",d:"Self-initiated spec ad, Hinglish UGC format."},
+ {f:"angle-bare-anatomy",c:"sample",tag:"ANGLE TEST · SAMPLE",t:"Bare Anatomy Angle Test",d:"Self-initiated spec ad, problem-first hook."}
+];
+var grid=document.getElementById('grid');
+grid.innerHTML=VIDEOS.map(function(v){
+ return '<article class="card" data-c="'+v.c+'"><div class="phone">'+
+ '<video preload="none" playsinline poster="thumbs/'+v.f+'.jpg" src="videos/'+v.f+'.mp4"></video>'+
+ '<button class="play" aria-label="Play '+v.t+'"><span>&#9654;</span></button></div>'+
+ '<div class="meta"><span class="tag'+(v.c==='sample'?' sample':'')+'">'+v.tag+'</span><h3>'+v.t+'</h3><p>'+v.d+'</p></div></article>';
+}).join('');
+grid.addEventListener('click',function(e){
+ var btn=e.target.closest('.play'); if(!btn) return;
+ var card=btn.closest('.card'), vid=card.querySelector('video');
+ document.querySelectorAll('video').forEach(function(o){ if(o!==vid){o.pause(); o.closest('.card').classList.remove('playing');} });
+ vid.controls=true; card.classList.add('playing');
+ var p=vid.play(); if(p) p.catch(function(){});
+});
+document.getElementById('filters').addEventListener('click',function(e){
+ var b=e.target.closest('button'); if(!b) return;
+ document.querySelectorAll('#filters button').forEach(function(x){x.classList.remove('on')});
+ b.classList.add('on');
+ var f=b.dataset.f;
+ document.querySelectorAll('.card').forEach(function(c){
+   c.style.display=(f==='all'||c.dataset.c===f)?'':'none';
+ });
+});
+var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting)en.target.classList.add('in')})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+</script>
+</body>
+</html>
